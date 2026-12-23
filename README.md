@@ -1,15 +1,15 @@
 # Python-Learning-Journal
-My progress self-teaching myself python!
+My progress self-teaching myself python! I want to keep track of my journey see I can see my progress and maybe share it with others who felt similarly scared to start like me!
 
 RECENT ENTRIES
 
-*12/22/2026 - Journal + Variables
+*12/22/2026 - Journal + Variables - 45 Minutes
 -Set this whole thing up and wrote data entry for the 20th
 -Began learning basics of Variables (decided on using freeCodeCamp)
   ~Variable naming rules and conventions, data types, comments, and print/type/isinstance function
     #Started keeping notes in a paper notebook. 2 pages already! I understand it pretty well and I'm excited for the workshop that's next (it's way too late and I can't do it today...). I recognized the comments thing from     VEX coding in one of my classes, which is cool.
 
-*12/20/2026 - Preparation
+*12/20/2026 - Preparation - 60 Minutes
 -Spent all day researching programs and apps
   ~For learning: freeCodeCamp, Harvard's CS50's Introduction to Programming with Python
   ~Absolutely struggled to download the Python installer, 3.1.5, and VS Coding
