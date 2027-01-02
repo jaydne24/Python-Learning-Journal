@@ -3,11 +3,28 @@ My progress self-teaching myself python! I want to keep track of my journey so I
 
 RECENT ENTRIES  
 ---
-* Day 6 | 12/31/2026 - Booleans and Conditionals Intro + Movie Ticket Booking Calculator + Travel Weather Planner - 100 Minutes  
+* Day 7 | 1/1/2027 - Functions and Scope + Kitchen Inventory Tracker + Apply Discount Function - 80 Minutes  
+-Lesson for Functions and Scope (1.5 pgs)  
+&nbsp;&nbsp;-Functions, def(), parameters & arguments, return, global/local scope  
+-Did the "Kitchen Inventory Tracker" Workshop: Used functions, math oprations, and if statements  
+&nbsp;&nbsp;-One function calculated and printed total number of items and printed how much of each type, one function determined if there were enough eggs to be used, and the third function used that used eggs function to determine if you could make a fried egg which was then used to update the first function's inventory  
+-Did the "Apply Discount Function" Lab: Used local variables, isinstance, and math in indented if/elif/else to give returns  
+&nbsp;&nbsp;-Checked if the variables (price, discount) were valid numbers, and if so calculated cost  
+&nbsp;&nbsp;&nbsp;&nbsp;-This one really took me time. My first struggles came in how to determine if the variables were numbers and send beck a message. I went back in my notes and determined I could use isinstance to return T/F, and if it was == to False then it'd return the failure message. It worked, but then I tried to use else for if they were numbers but it wasn't specific enough so for simplicty I also specified they both had to be numbers. My biggest struggle was getting proper results (it kept saying error or none whenever I intentionally put non-numbers), and when thinking I realized print naturally returned none for functions. So, I moved the print outside of the function and replaced it with return so I could print the given value instead of the function printing itself. A lot of mistakes and struggle, but I figured it out without searching and felt accomplished! Excerpt below:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;elif isinstance(discount, (float, int)) == False:  #  If the discount is not a number (there's one for price above it)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 'The price should be a number'  #  Say the price should be one (this is within function apply_discount, so return works)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;elif isinstance(price, (float, int)) and isinstance(discount, (float, int)):  #  If both discount and price are numbers  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if price <= 0:  #  If price is 0/negative  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 'The price should be greater than 0'  #  Say it should be positive, no such thing as negative price  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;elif discount < 0 or discount > 100:  #  If discounnt is negative or more than 100  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 'The discount should be between 0 and 100'  #  Say it should be between, can't be negative or more than 100% off  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return price - (price * (discount * .01))  #  If parameters don't fulfill previous conditions, calculate price  
+  
+* Day 6 | 12/31/2026 - Booleans and Conditionals + Movie Ticket Booking Calculator + Travel Weather Planner - 100 Minutes  
 -Lesson for Booleans and Conditionals (1.5 pgs)  
 &nbsp;&nbsp;-Conditional statements and comparison operators, truthy/falsy values, boolean operators (and/or/not), short-circuiting, identity operators (is/isnot)  
 &nbsp;&nbsp;&nbsp;&nbsp;Familiar from VEX coding! Is a bit confusing with weirdly worded and complex explanations (especially w/ things like != and is not), but I found it easier to translate these to normal logical sentences based on what I needed. Made it feel real world and understandable.  
--Did the "Movie Ticket Booking Calculator" Workshop: Uses various variables in if/elif/else statements  
+-Did the "Movie Ticket Booking Calculator" Workshop: Uses variables in if/elif/else statements  
 &nbsp;&nbsp;-Checked the various conditions (e.g. age, time) to determine eligibility to purchase a ticket as well as the final price after extra charges and discounts determined by the conditions  
 &nbsp;&nbsp;&nbsp;&nbsp;-Starting to feel complex, and its getting more fun because of that. Feels like a puzzle! Still doesn't feel too complicated, and again seeing something that could easily be useful in real life.  
 -Did the "Travel Weather Plan" Lab: Create variables and assign your own values, use in if/elif/else statements  
